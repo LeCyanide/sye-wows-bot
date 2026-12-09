@@ -188,9 +188,8 @@ On a machine with World of Warships installed, with
 
 ```bash
 git clone https://github.com/LeCyanide/replay-parser.git
-git clone --depth 1 https://github.com/LeCyanide/tactics-suite.git
 cd replay-parser
-scripts/build-data.sh "<game install>" ../tactics-suite/seed/maps ./wows-data 15_10_0
+scripts/build-data.sh "<game install>" ./wows-data 15_11_0
 ```
 
 `<game install>` is the folder holding `bin/` and `res_packages/`, for
